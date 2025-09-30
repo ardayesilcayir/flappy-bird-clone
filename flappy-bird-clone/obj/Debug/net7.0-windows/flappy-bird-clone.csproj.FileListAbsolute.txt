@@ -1,0 +1,17 @@
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\bin\Debug\net7.0-windows\flappy-bird-clone.exe
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\bin\Debug\net7.0-windows\flappy-bird-clone.deps.json
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\bin\Debug\net7.0-windows\flappy-bird-clone.runtimeconfig.json
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\bin\Debug\net7.0-windows\flappy-bird-clone.dll
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\bin\Debug\net7.0-windows\flappy-bird-clone.pdb
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\obj\Debug\net7.0-windows\flappy_bird_clone.Form1.resources
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\obj\Debug\net7.0-windows\flappy_bird_clone.Properties.Resources.resources
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\obj\Debug\net7.0-windows\flappy-bird-clone.csproj.GenerateResource.cache
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\obj\Debug\net7.0-windows\flappy-bird-clone.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\obj\Debug\net7.0-windows\flappy-bird-clone.AssemblyInfoInputs.cache
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\obj\Debug\net7.0-windows\flappy-bird-clone.AssemblyInfo.cs
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\obj\Debug\net7.0-windows\flappy-bird-clone.csproj.CoreCompileInputs.cache
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\obj\Debug\net7.0-windows\flappy-bird-clone.dll
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\obj\Debug\net7.0-windows\refint\flappy-bird-clone.dll
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\obj\Debug\net7.0-windows\flappy-bird-clone.pdb
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\obj\Debug\net7.0-windows\flappy-bird-clone.genruntimeconfig.cache
+C:\Users\arda\source\repos\flappy-bird-clone\flappy-bird-clone\obj\Debug\net7.0-windows\ref\flappy-bird-clone.dll
